@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cursor-cloud-agents": {
+      "command": "cursor-cloud-agents-mcp",
+      "args": [],
+      "env": {
+        "CURSOR_API_KEY": "crsr_..."
+      }
+    }
+  }
+}

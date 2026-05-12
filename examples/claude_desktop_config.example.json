@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cursor-cloud-agents": {
+      "command": "/path/to/uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/taka392/cursor-cloud-agents-mcp.git",
+        "cursor-cloud-agents-mcp"
+      ],
+      "env": {
+        "CURSOR_API_KEY": "crsr_..."
+      }
+    }
+  }
+}
